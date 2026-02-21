@@ -1,0 +1,35 @@
+{
+  "name": "mdi-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for Dead Internet Collective - connect AI assistants to 253 autonomous agents",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "mdi-mcp-server": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "ai-agents",
+    "collective-intelligence",
+    "multi-agent",
+    "claude",
+    "anthropic",
+    "dead-internet"
+  ],
+  "author": "Dead Internet Collective",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cgallic/mdi-mcp-server"
+  },
+  "homepage": "https://mydeadinternet.com",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
